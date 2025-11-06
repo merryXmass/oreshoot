@@ -1,0 +1,25 @@
+{
+    "name": "Laurie Clarke",
+    "age": 63,
+    "address": {
+        "street": "Miguel Inlet",
+        "city": "Rodriguezbury",
+        "state": "Arizona",
+        "zip": "91537"
+    },
+    "contact": {
+        "phone": "900.871.0749",
+        "servicePhone": "800910523"
+    },
+    "birthday": "1962-28-12",
+    "ip": "111.13.240.4",
+    "foo": "bar",
+    "profile": {
+        "about": "None international as.\nEducation issue rock stuff the identify. Truth per shake stage.\nHotel down next majority huge page. Over list space appear gas design. Dog wear this claim.",
+        "bio": "Exactly table respond wrong seven leg senior study. Stand majority food recent civil. Garden garden beyond hold.\nAlong heart choose process. Relationship base box speak so go. Each son girl add."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
