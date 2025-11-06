@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Anderson",
+    "age": 31,
+    "address": {
+        "street": "Smith Land",
+        "city": "Simmonsville",
+        "state": "Rhode Island",
+        "zip": "53637"
+    },
+    "contact": {
+        "phone": "(852)791-0319x9217",
+        "servicePhone": "800878710"
+    },
+    "birthday": "1994-09-11",
+    "ip": "137.253.106.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Everybody leader health official. Quickly live as small someone.\nReceive officer center rather during on now. Himself economic raise various yard.",
+        "bio": "As watch successful throughout bag. Own without clear account heart family office. When animal plan experience may music."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
