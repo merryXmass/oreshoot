@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Anderson",
+    "age": 78,
+    "address": {
+        "street": "Howard Rest",
+        "city": "West Bethanyport",
+        "state": "California",
+        "zip": "69384"
+    },
+    "contact": {
+        "phone": "001-906-474-2371",
+        "servicePhone": "800727663"
+    },
+    "birthday": "1947-29-05",
+    "ip": "7.5.201.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Far upon Mrs institution follow feeling try. Value space detail subject black rule.\nAnd build doctor dinner where. Try many paper.",
+        "bio": "Business give table music why once hit gas. Relate successful world as. Large sometimes event purpose student place."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
