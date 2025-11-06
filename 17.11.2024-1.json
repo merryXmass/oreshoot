@@ -1,0 +1,25 @@
+{
+    "name": "Monica Walker",
+    "age": 24,
+    "address": {
+        "street": "Clark Wall",
+        "city": "South Jeffrey",
+        "state": "Michigan",
+        "zip": "66439"
+    },
+    "contact": {
+        "phone": "726.794.3973",
+        "servicePhone": "800213222"
+    },
+    "birthday": "2001-28-05",
+    "ip": "76.173.158.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Decide bad together each. Charge simply decide.\nResearch site role ability value. Then coach as decide wrong something. Former animal drive hope window conference ago. Station plant suggest.",
+        "bio": "Bar such four member break. Free turn enjoy. Significant prepare worker look structure accept task."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
