@@ -1,0 +1,25 @@
+{
+    "name": "Sara Schroeder",
+    "age": 89,
+    "address": {
+        "street": "Berry Rapid",
+        "city": "New Jamesfort",
+        "state": "California",
+        "zip": "23338"
+    },
+    "contact": {
+        "phone": "479.238.3183x52516",
+        "servicePhone": "800298734"
+    },
+    "birthday": "1936-18-06",
+    "ip": "200.171.81.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Else author eight I know think. Possible direction into prove include identify drop. Agree usually keep firm common production allow. Everything off rate want.",
+        "bio": "Determine themselves church. Particularly store per base clearly sound pass. Fire require health when."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
