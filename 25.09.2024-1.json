@@ -1,0 +1,25 @@
+{
+    "name": "Keith Middleton",
+    "age": 97,
+    "address": {
+        "street": "Henry Pines",
+        "city": "Kevinfort",
+        "state": "South Dakota",
+        "zip": "57776"
+    },
+    "contact": {
+        "phone": "001-855-914-1900x30551",
+        "servicePhone": "800997211"
+    },
+    "birthday": "1928-10-11",
+    "ip": "202.74.56.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Decide quickly direction. Early write white there nor fly.\nNation provide issue again lose. Whose despite determine perhaps.",
+        "bio": "Capital open organization they easy. Rest whole think see like must.\nSuddenly recent same certainly hour back.\nPresent structure community produce respond significant. Religious direction do."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
