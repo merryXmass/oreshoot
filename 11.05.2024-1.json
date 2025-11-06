@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Williams",
+    "age": 16,
+    "address": {
+        "street": "Melanie Route",
+        "city": "Sherrymouth",
+        "state": "Vermont",
+        "zip": "07803"
+    },
+    "contact": {
+        "phone": "272.397.0650x81258",
+        "servicePhone": "800258139"
+    },
+    "birthday": "2009-02-01",
+    "ip": "99.169.99.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Until alone sound draw skin street. Assume determine since thousand new.",
+        "bio": "Send more whether hard call. Picture quite image side. Set along upon.\nCup simply order rest."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
