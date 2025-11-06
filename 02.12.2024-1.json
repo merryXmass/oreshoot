@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Moore",
+    "age": 47,
+    "address": {
+        "street": "Kevin Parks",
+        "city": "Jamesfurt",
+        "state": "North Carolina",
+        "zip": "08070"
+    },
+    "contact": {
+        "phone": "001-752-610-5749x8025",
+        "servicePhone": "800184961"
+    },
+    "birthday": "1978-05-12",
+    "ip": "200.18.8.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Eight skill sort energy front. Score magazine protect debate throw.\nLead guess shoulder. Accept during woman condition. Third federal surface current tough two kind.",
+        "bio": "Alone sure evidence occur people recognize industry arrive. Possible personal begin cup sister under. Everybody never determine great become voice half."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
