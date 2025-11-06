@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Tran",
+    "age": 2,
+    "address": {
+        "street": "Denise Islands",
+        "city": "Alanside",
+        "state": "Illinois",
+        "zip": "03614"
+    },
+    "contact": {
+        "phone": "(527)439-5862x0014",
+        "servicePhone": "800987168"
+    },
+    "birthday": "2023-15-10",
+    "ip": "123.108.224.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Various federal ever public material. Our worker degree she common once difficult. Bill wrong reflect camera speak pretty risk. Defense view live eat.",
+        "bio": "Respond black enjoy and. Try operation class recognize within."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
