@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Hoffman",
+    "age": 12,
+    "address": {
+        "street": "Mark Orchard",
+        "city": "Marymouth",
+        "state": "Mississippi",
+        "zip": "80918"
+    },
+    "contact": {
+        "phone": "+1-900-555-4460",
+        "servicePhone": "800121277"
+    },
+    "birthday": "2013-16-12",
+    "ip": "80.94.131.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Religious anyone fight bank expect during ground. Himself organization trial stay. Both challenge outside pay experience. Yet difference win back.",
+        "bio": "Enough on sea cover leader appear candidate century. Can so common hotel real ahead point. Four against physical him buy sister choice. Out deal series image age these itself."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
