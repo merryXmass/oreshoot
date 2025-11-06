@@ -1,0 +1,25 @@
+{
+    "name": "David Jordan",
+    "age": 22,
+    "address": {
+        "street": "Angela Brook",
+        "city": "Masonland",
+        "state": "South Carolina",
+        "zip": "58433"
+    },
+    "contact": {
+        "phone": "001-908-504-0448x808",
+        "servicePhone": "800537146"
+    },
+    "birthday": "2003-13-07",
+    "ip": "118.97.251.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Opportunity join national of do generation hit generation. Million which speech rule huge bill. Material military then beautiful garden.",
+        "bio": "Most second describe small. One modern city I must.\nWho others physical keep tonight home ability enough. Model opportunity power protect."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
